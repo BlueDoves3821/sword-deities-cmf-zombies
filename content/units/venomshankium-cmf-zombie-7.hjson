@@ -1,0 +1,73 @@
+  type: mech
+  description: "A CMF zombie, requires commanding, dies off 10 minutes after spawning."
+  name: "[#A4C360]Venomshankium []CMF Zombie (Mortar)"
+  details: "A ranged zombie type, fires stronger projectiles."
+  speed: 0.5
+  envDisabled: 0
+  hidden: false
+  hitSize: 8
+  health: 500
+  rotateSpeed: 7
+  immunities: []
+  drawCell: false
+  useUnitCap: false
+  deathSound: vsm-sfx
+  stepSound: vsm-step
+  outlines: false
+  createScorch: false
+  weapons:[
+    {
+    name: vsczm-weapon
+    x: 0
+    y: 2
+    shootY: 0
+    targetAir: false
+    targetGround: true
+    rotate: false
+    reload: 60
+    shootCone: 4
+    shootSound: stepMud
+    recoil: 0
+    mirror: false
+    top: true
+    inaccuracy: 5
+    bullet: {
+  type: ArtilleryBulletType
+  speed: 5
+  lifetime: 80
+  trailLength: 30
+  trailWidth: 1.5
+  trailColor: 184D38
+  frontColor: ADECA4
+  backColor: 89DB89
+  sprite: circle-bullet
+  damage: 90
+  splashDamage: 40
+  splashDamageRadius: 15
+    }
+    }
+    {
+     reload: 60
+        x: 0
+        y: 0
+        mirror: false
+        shootSound: none
+        alwaysShooting: true
+        shoot: {
+        firstShotDelay: 36000
+        }
+            bullet: {
+            type: BulletType
+            instantDisappear: true
+            damage: 0
+            killShooter: true
+    }
+    }
+  ]
+  research: {
+    parent: venomshankium-cmf-zombie-6
+    requirements: [
+      sword-deities-mod-swordium/70
+      sword-deities-mod-venomshankium/70
+]
+}

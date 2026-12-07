@@ -1,0 +1,74 @@
+  type: mech
+  description: "A CMF zombie, requires commanding, dies off 10 minutes after spawning."
+  name: "[#A4C360]Venomshankium []CMF Zombie (Blaster)"
+  details: "A ranged zombie type, fires projectiles."
+  speed: 0.7
+  envDisabled: 0
+  hidden: false
+  hitSize: 8
+  health: 300
+  rotateSpeed: 7
+  immunities: []
+  drawCell: false
+  useUnitCap: false
+  deathSound: vsm-sfx
+  stepSound: vsm-step
+  outlines: false
+  createScorch: false
+  weapons:[
+    {
+    name: vsczb-weapon
+    x: 3
+    y: 2
+    shootY: 0
+    targetAir: false
+    targetGround: true
+    rotate: false
+    reload: 40
+    shootCone: 4
+    shootSound: stepMud
+    recoil: 0.5
+    mirror: false
+    top: true
+    inaccuracy: 2
+    bullet: {
+  type: BasicBulletType
+  speed: 6.5
+  lifetime: 40
+  recoil: 0.1
+  trailLength: 30
+  trailWidth: 1.5
+  trailColor: 202B81
+  frontColor: 2A38A9
+  backColor: 253194
+  sprite: circle-bullet
+  damage: 30
+  splashDamage: 15
+  splashDamageRadius: 5
+    }
+    }
+    {
+     reload: 60
+        x: 0
+        y: 0
+        mirror: false
+        shootSound: none
+        alwaysShooting: true
+        shoot: {
+        firstShotDelay: 36000
+        }
+            bullet: {
+            type: BulletType
+            instantDisappear: true
+            damage: 0
+            killShooter: true
+    }
+    }
+  ]
+  research: {
+    parent: venomshankium-cmf-zombie-1
+    requirements: [
+      sword-deities-mod-swordium/20
+      sword-deities-mod-venomshankium/20
+]
+}

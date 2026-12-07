@@ -1,0 +1,162 @@
+  type: mech
+  description: "A CMF zombie, requires commanding, dies off 10 minutes after spawning."
+  name: "[#A4C360]Venomshankium []CMF Zombie (Bomber)"
+  details: "A bomber zombie type, chases down units, then explodes, dealing massive damage."
+  speed: 0.75
+  envDisabled: 0
+  hidden: false
+  hitSize: 8
+  health: 600
+  rotateSpeed: 7
+  immunities: []
+  drawCell: false
+  useUnitCap: false
+  deathSound: vsm-sfx
+  stepSound: vsm-step
+  outlines: false
+  createScorch: false
+  weapons:[
+{
+rotate: false
+mirror: false
+name: vscze-weapon
+x: 0
+y: 0
+reload: 240
+ignoreRotation: true
+shootCone: 360
+shootSound: blockExplode3
+shootStatus: fast
+shootStatusDuration: 60
+ shoot: {
+ firstShotDelay: 60
+  }
+  bullet: {
+  type: MissileBulletType
+  instantDisappear: true
+  damage: 0
+  splashDamage: 500
+  splashDamageRadius: 70
+  hitSound: none
+  despawnEffect: none
+  killShooter: true
+  shootEffect: {
+            type: MultiEffect
+                effects: [
+        {
+            type: WaveEffect
+            sizeFrom: 40
+            sizeTo: 100
+            strokeFrom: 3
+            strokeTo: 0
+            sizeInterp: exp5Out
+            colorInterp: exp5In
+            lifetime: 80
+            colorFrom: ED44E9AA
+            colorTo: 7D20AD00
+        }
+        {
+            type: ParticleEffect
+            length: 0
+            sizeFrom: 40
+            sizeTo: 40
+            colorFrom: ED44E9AA
+            colorTo: 7D20AD00
+            lifetime: 80
+            particles: 1
+        }
+{
+type: SoundEffect
+sound: unitExplode3
+maxPitch: 1
+minPitch: 1
+minVolume: 1
+maxVolume: 1
+effect: none
+}
+{
+type: SoundEffect
+sound: explosionDull
+maxPitch: 0.75
+minPitch: 0.75
+minVolume: 1
+maxVolume: 1
+effect: none
+}
+
+                ]
+            }
+chargeEffect: {
+type: MultiEffect
+    effects: [
+    {
+    type: WaveEffect
+    lifetime: 60
+    sizeFrom: 40
+    sizeTo: 40
+    colorInterp: exp5Out
+    strokeFrom: 0
+    strokeTo: 3
+    colorFrom: 7D20AD00
+    colorTo: ED44E9AA
+}
+
+      {
+    type: ParticleEffect
+    baseLength: -100
+    length: 100
+    lifetime: 60
+    particles: 20
+    colorFrom: 7D20AD00
+    colorTo: ED44E9ff
+    sizeFrom: 0
+    sizeTo: 3
+      }
+    {
+    type: ParticleEffect
+    particles: 1
+    sizeFrom: 40
+    sizeTo: 40
+    length: 0
+    lifetime: 60
+    colorFrom: 7D20AD00
+    colorTo: ED44E9AA
+    }
+{
+type: SoundEffect
+sound: chargeVela
+maxPitch: 0.8
+minPitch: 0.8
+minVolume: 1
+maxVolume: 1
+effect: none
+}
+]
+}
+  }
+  }
+    {
+     reload: 60
+        x: 0
+        y: 0
+        mirror: false
+        shootSound: none
+        alwaysShooting: true
+        shoot: {
+        firstShotDelay: 36000
+        }
+            bullet: {
+            type: BulletType
+            instantDisappear: true
+            damage: 0
+            killShooter: true
+    }
+    }
+  ]
+  research: {
+    parent: venomshankium-cmf-zombie-3
+    requirements: [
+      sword-deities-mod-swordium/40
+      sword-deities-mod-venomshankium/40
+]
+}

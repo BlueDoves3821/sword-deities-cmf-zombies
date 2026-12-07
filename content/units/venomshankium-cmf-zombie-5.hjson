@@ -1,0 +1,132 @@
+  type: mech
+  description: "A CMF zombie, requires commanding, dies off 10 minutes after spawning."
+  name: "[#A4C360]Venomshankium []CMF Zombie (Charger)"
+  details: "A charging zombie type, tanky, moves & attacks slow, charges towards units."
+  speed: 0.6
+  envDisabled: 0
+  hidden: false
+  hitSize: 8
+  health: 750
+  rotateSpeed: 5
+  immunities: []
+  drawCell: false
+  useUnitCap: false
+  deathSound: vsm-sfx
+  stepSound: swordium-unit-step
+  outlines: false
+  createScorch: false
+  weapons:[
+    {
+    name: vsczch-weapon
+    x: 3
+    y: 2
+    shootY: 0
+    targetAir: false
+    targetGround: true
+    rotate: false
+    reload: 40
+    shootCone: 4
+    shootSound: vsm-sfx2
+    recoil: -2
+    mirror: false
+    top: false
+    layerOffset: -0.01
+    bullet: {
+      type: BasicBulletType
+      speed: 10
+      damage: 130
+      lifetime: 4
+      recoil: -1
+      width: 0
+      height: 0
+      hitEffect: none
+      despawnEffect: none
+      shootEffect: none
+      smokeEffect: none
+     }
+    }
+    {
+     reload: 60
+        x: 0
+        y: 0
+        mirror: false
+        shootSound: none
+        alwaysShooting: true
+        shoot: {
+        firstShotDelay: 36000
+        }
+            bullet: {
+            type: BulletType
+            instantDisappear: true
+            damage: 0
+            killShooter: true
+    }
+    }
+{
+name: vsczch-charge
+reload: 1200
+x: 0
+y: 0
+targetAir: false
+targetGround: true
+mirror: false
+rotate: false
+inaccuracy: 0
+top: false
+chargeSound: vsm-sfx
+shootSound: darkheartium-unit-step
+soundPitchMin: 1
+soundPitchMax: 1
+recoil: 0
+shoot: {
+shots: 8
+shotDelay: 10
+firstShotDelay: 30
+}
+shake: 3
+shootStatus: unmoving
+shootStatusDuration: 110
+bullet: {
+		type: BulletType
+		damage: 200
+		speed: 15
+		splashDamage: 120
+		splashDamageRadius: 6
+		absorbable: true
+  homingPower: 1
+		lifetime: 2
+		pierce: true
+  pierceCap: 5
+		hitEffect: none
+		shootEffect: explosion
+		smokeEffect: none
+		despawnEffect: none
+chargeEffect: {
+type: MultiEffect
+    effects: [
+    {
+    type: WaveEffect
+    lifetime: 30
+    sizeFrom: 0
+    sizeTo: 40
+    colorInterp: exp5Out
+    strokeFrom: 0
+    strokeTo: 3
+    colorFrom: 12CEC3AA
+    colorTo: 12CEC300
+}
+]
+}
+		impact: true
+		despawnHit: true
+		recoil: -7
+}
+}
+  ]
+  research: {
+    parent: venomshankium-cmf-zombie-4
+    requirements: [
+      sword-deities-mod-swordium/50
+      sword-deities-mod-venomshankium/50
+]
+}

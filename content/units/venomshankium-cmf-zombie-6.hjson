@@ -1,0 +1,78 @@
+  type: mech
+  description: "A CMF zombie, requires commanding, dies off 10 minutes after spawning."
+  name: "[#A4C360]Venomshankium []CMF Zombie (Splitter)"
+  details: "A spliting zombie type, upon death, it splits itself into 4 crawlers, can only attack via melee."
+  speed: 0.74
+  envDisabled: 0
+  hidden: false
+  hitSize: 8
+  health: 600
+  rotateSpeed: 7
+  immunities: []
+  drawCell: false
+  useUnitCap: false
+  deathSound: vsm-sfx
+  stepSound: vsm-step
+  outlines: false
+  createScorch: false
+  weapons:[
+    {
+    name: vsczs-weapon
+    x: 3
+    y: 2
+    shootY: 0
+    targetAir: true
+    targetGround: true
+    rotate: false
+    reload: 40
+    shootCone: 4
+    shootSound: vsm-sfx2
+    recoil: -2
+    mirror: true
+    top: true
+    layerOffset: -0.01
+    bullet: {
+      type: BasicBulletType
+      speed: 10
+      damage: 100
+      lifetime: 4
+      width: 0
+      height: 0
+      hitEffect: none
+      despawnEffect: none
+      shootEffect: none
+      smokeEffect: none
+     }
+    }
+    {
+     reload: 60
+        x: 0
+        y: 0
+        mirror: false
+        shootSound: none
+        alwaysShooting: true
+        shoot: {
+        firstShotDelay: 36000
+        }
+            bullet: {
+            type: BulletType
+            instantDisappear: true
+            damage: 0
+            killShooter: true
+    }
+    }
+  ]
+abilities:[
+{
+  type: SpawnDeathAbility
+  unit: venomshankium-cmf-zombie-3
+  amount: 4
+  }
+]
+  research: {
+    parent: venomshankium-cmf-zombie-5
+    requirements: [
+      sword-deities-mod-swordium/60
+      sword-deities-mod-venomshankium/60
+]
+}

@@ -1,0 +1,105 @@
+  type: mech
+  description: "A CMF zombie, requires commanding, dies off 10 minutes after spawning."
+  name: "[#A4C360]Venomshankium []CMF Zombie (Slammer)"
+  details: "A tanky zombie type, chases down units & slams itselves, can only attack via melee."
+  speed: 0.75
+  envDisabled: 0
+  hidden: false
+  hitSize: 8
+  health: 900
+  rotateSpeed: 7
+  immunities: []
+  drawCell: false
+  useUnitCap: false
+  deathSound: vsm-sfx
+  stepSound: darkheartium-unit-step
+  stepShake: 5
+  outlines: false
+  createScorch: false
+  weapons:[
+    {
+    name: vsczsl-weaponr
+    x: 3
+    y: 2
+    shootY: 0
+    targetAir: false
+    targetGround: true
+    rotate: false
+    reload: 50
+    shootCone: 4
+    shootSound: vsm-sfx2
+    soundPitchMax: 0.7
+    soundPitchMin: 0.7
+    recoil: -2
+    mirror: false
+    top: true
+    layerOffset: -0.01
+    bullet: {
+      type: BasicBulletType
+      speed: 10
+      damage: 150
+      lifetime: 4
+      width: 0
+      height: 0
+      hitEffect: none
+      despawnEffect: none
+      shootEffect: none
+      smokeEffect: none
+     }
+    }
+    {
+    name: vsczsl-weaponl
+    x: -3
+    y: 2
+    shootY: 0
+    targetAir: false
+    targetGround: true
+    rotate: false
+    reload: 150
+    shootCone: 4
+    shootSound: vsm-sfx2
+    soundPitchMax: 0.7
+    soundPitchMin: 0.7
+    recoil: -2
+    mirror: false
+    top: true
+    layerOffset: -0.01
+    bullet: {
+      type: BasicBulletType
+      speed: 10
+      damage: 300
+      recoil: -3
+      lifetime: 4
+      width: 0
+      height: 0
+      hitEffect: none
+      despawnEffect: none
+      shootEffect: none
+      smokeEffect: none
+     }
+    }
+    {
+     reload: 60
+        x: 0
+        y: 0
+        mirror: false
+        shootSound: none
+        alwaysShooting: true
+        shoot: {
+        firstShotDelay: 36000
+        }
+            bullet: {
+            type: BulletType
+            instantDisappear: true
+            damage: 0
+            killShooter: true
+    }
+    }
+  ]
+  research: {
+    parent: venomshankium-cmf-zombie-7
+    requirements: [
+      sword-deities-mod-swordium/80
+      sword-deities-mod-venomshankium/80
+]
+}

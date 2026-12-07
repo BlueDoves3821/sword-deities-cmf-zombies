@@ -1,0 +1,73 @@
+  type: flying
+  description: "A CMF zombie, requires commanding, dies off 10 minutes after spawning."
+  name: "[#A4C360]Venomshankium []CMF Zombie (Ghost)"
+  details: "A ghost zombie type, can fly over terrain, has extremely low health, can only attack via melee."
+  speed: 2.25
+  envDisabled: 0
+  hidden: false
+  hitSize: 8
+  health: 120
+  rotateSpeed: 7
+  immunities: []
+  flying: true
+  drawCell: false
+  useUnitCap: false
+  deathSound: vsm-sfx
+  createWreck: false
+  engineSize: 0
+  outlines: false
+  createScorch: false
+  physics: false
+  weapons:[
+    {
+    name: vsczg-weapon
+    x: 3
+    y: 2
+    shootY: 0
+    targetAir: true
+    targetGround: true
+    rotate: false
+    reload: 30
+    shootCone: 4
+    shootSound: vsm-sfx2
+    recoil: -2
+    mirror: true
+    top: true
+    bullet: {
+      type: BasicBulletType
+      speed: 10
+      damage: 50
+      lifetime: 4
+      width: 0
+      height: 0
+      hitEffect: none
+      despawnEffect: none
+      shootEffect: none
+      smokeEffect: none
+     }
+    }
+    {
+     reload: 60
+        x: 0
+        y: 0
+        mirror: false
+        shootSound: none
+        alwaysShooting: true
+        shoot: {
+        firstShotDelay: 36000
+        }
+            bullet: {
+            type: BulletType
+            instantDisappear: true
+            damage: 0
+            killShooter: true
+    }
+    }
+  ]
+  research: {
+    parent: venomshankium-cmf-zombie-8
+    requirements: [
+      sword-deities-mod-swordium/90
+      sword-deities-mod-venomshankium/90
+]
+}
