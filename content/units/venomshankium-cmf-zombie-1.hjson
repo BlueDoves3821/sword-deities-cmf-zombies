@@ -1,0 +1,70 @@
+  type: mech
+  description: "A CMF zombie, requires commanding, dies off 10 minutes after spawning."
+  name: "[#A4C360]Venomshankium []CMF Zombie (Regular)"
+  details: "A generic zombie type, chases down units, can only attack via melee."
+  speed: 0.8
+  envDisabled: 0
+  hidden: false
+  hitSize: 8
+  health: 400
+  rotateSpeed: 7
+  immunities: []
+  drawCell: false
+  useUnitCap: false
+  deathSound: vsm-sfx
+  stepSound: vsm-step
+  outlines: false
+  createScorch: false
+  weapons:[
+    {
+    name: vsczr-weapon
+    x: 3
+    y: 2
+    shootY: 0
+    targetAir: true
+    targetGround: true
+    rotate: false
+    reload: 30
+    shootCone: 4
+    shootSound: vsm-sfx2
+    recoil: -2
+    mirror: true
+    top: true
+    bullet: {
+      type: BasicBulletType
+      speed: 10
+      damage: 80
+      lifetime: 4
+      width: 0
+      height: 0
+      hitEffect: none
+      despawnEffect: none
+      shootEffect: none
+      smokeEffect: none
+     }
+    }
+    {
+     reload: 60
+        x: 0
+        y: 0
+        mirror: false
+        shootSound: none
+        alwaysShooting: true
+        shoot: {
+        firstShotDelay: 36000
+        }
+            bullet: {
+            type: BulletType
+            instantDisappear: true
+            damage: 0
+            killShooter: true
+    }
+    }
+  ]
+  research: {
+    parent: venomshankium-cmf-zombie-spawner
+    requirements: [
+      sword-deities-mod-swordium/10
+      sword-deities-mod-venomshankium/10
+]
+}
