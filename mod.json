@@ -1,0 +1,19 @@
+name: "sword-deities-cmf-zombies"
+displayName: "PHIGHTING! [#ff5959[]]SWORD [[]]DEITIES: [#A4C360[]]CMF ZOMBIES"
+author: BlueDoves3821
+description: '''
+[#A4C360[]]Are you prepared to feel the wrath of the undead?
+
+[#ffffff[]]A mod add-on for the [#ff5959[]]sword [#ffffff[]]deities mod.
+
+This mod adds a CMF zombie spawner which spawns 9 types of zombies, it's basically "what if the [#A4C360[]]venomshankium's [#ffffff[]]minion had multiple types?"
+
+[red[]]note: this add-on requires the [#ff5959[]]sword [red[]]deities mod to operate!
+'''
+version: "1"
+subtitle: "[#A4C360[]]Rise my minions!"
+minGameVersion: "136.1"
+dependencies: [
+sword-deities-mod
+]
+hideBrowser: true
