@@ -1,0 +1,85 @@
+// resued the depercated venomshankium minion spawner to create this spawner.
+Name: "[#A4C360]Venomshankium[] CMF Zombie Spawner"
+description: "Spawns one out of nine types of zombies, only requires [#A4C360]venomshankium[] to spawn zombies."
+details: "Disclaimer: All nine types of zombies will die off after 10 minutes in an effort to reduce lag from having alot of zombies spawned."
+type: UnitFactory
+health: 400
+size: 2
+consumesPower: false
+plans: [
+  {
+    unit: venomshankium-cmf-zombie-1
+    time: 30
+    requirements: [
+sword-deities-mod-venomshankium/5
+    ]
+ }
+  {
+    unit: venomshankium-cmf-zombie-2
+    time: 30
+    requirements: [
+sword-deities-mod-venomshankium/10
+    ]
+ }
+  {
+    unit: venomshankium-cmf-zombie-3
+    time: 30
+    requirements: [
+sword-deities-mod-venomshankium/10
+    ]
+ }
+  {
+    unit: venomshankium-cmf-zombie-4
+    time: 30
+    requirements: [
+sword-deities-mod-venomshankium/20
+    ]
+ }
+  {
+    unit: venomshankium-cmf-zombie-5
+    time: 30
+    requirements: [
+sword-deities-mod-venomshankium/20
+    ]
+ }
+  {
+    unit: venomshankium-cmf-zombie-6
+    time: 30
+    requirements: [
+sword-deities-mod-venomshankium/20
+    ]
+ }
+  {
+    unit: venomshankium-cmf-zombie-7
+    time: 30
+    requirements: [
+sword-deities-mod-venomshankium/30
+    ]
+ }
+  {
+    unit: venomshankium-cmf-zombie-8
+    time: 30
+    requirements: [
+sword-deities-mod-venomshankium/30
+    ]
+ }
+  {
+    unit: venomshankium-cmf-zombie-9
+    time: 30
+    requirements: [
+sword-deities-mod-venomshankium/30
+    ]
+ }
+]
+requirements: [
+sword-deities-mod-swordium/100
+sword-deities-mod-venomshankium/100
+]
+  research: {
+    parent: sword-deities-mod-venomshankium-converter
+    requirements: [
+      sword-deities-mod-swordium/100
+      sword-deities-mod-venomshankium/100
+]
+}
+category: units
